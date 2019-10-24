@@ -73,19 +73,19 @@ FMZ平台回测分模拟级回测和实盘级回测两种。模拟级回测根�
 
 - 策略编辑页面和策略回测页面切换的快捷键
 
-  /upload/asset/173d8d19fe34047e4cf4.png 
+  ![](https://www.fmz.com/upload/asset/173d8d19fe34047e4cf4.png) 
 
   使用```Ctrl + e```键，切换回测页面和策略编辑页面，按住```Ctrl```键后，单按```e```键。
 
 - 策略保存的快捷键
 
-  /upload/asset/16eed7f6369526c16c5b.png
+  ![](https://www.fmz.com/upload/asset/16eed7f6369526c16c5b.png)
 
   使用```Ctrl + s```键，保存策略。
 
 - 启动回测的快捷键
 
-  /upload/asset/174c9221398c0dda95fe.png   
+  ![](https://www.fmz.com/upload/asset/174c9221398c0dda95fe.png)
 
   使用```Ctrl + r```键，启动回测。
 
@@ -167,17 +167,17 @@ FMZ平台回测分模拟级回测和实盘级回测两种。模拟级回测根�
     
   - 回测添加交易所对象
       
-    https://dn-filebox.qbox.me/bbf3d25fc0e0f4d7a48f2bcf2bea22ed4dbcff2f.png
+    ![](https://dn-filebox.qbox.me/bbf3d25fc0e0f4d7a48f2bcf2bea22ed4dbcff2f.png)
     
   - 实盘机器人页面添加交易所对象
     
-    https://dn-filebox.qbox.me/736da13869ba0ece266c03ac14a06dbe7dcaf77d.png
+    ![](https://dn-filebox.qbox.me/736da13869ba0ece266c03ac14a06dbe7dcaf77d.png)
     
 - exchanges
 
   ```exchange```的数组，包含多个交易所对象，```exchanges[0]```即是```exchange```。
         
-  https://dn-filebox.qbox.me/2c364559d7bfa6efd90f3d4e4904ac2ba40c862f.png
+  ![](https://dn-filebox.qbox.me/2c364559d7bfa6efd90f3d4e4904ac2ba40c862f.png)
 
 - 常量
 
@@ -224,15 +224,15 @@ FMZ平台回测分模拟级回测和实盘级回测两种。模拟级回测根�
    在设置策略参数时，可以使用```@```符号来控制参数显示依赖。
    如图：
 
-   https://dn-filebox.qbox.me/8676841d45db8872d6a2f3c608f7e6351c32885e.png
+   ![](https://dn-filebox.qbox.me/8676841d45db8872d6a2f3c608f7e6351c32885e.png)
 
    第一个参数名称为**test1**，参数类型是下拉框，并且有三个选项，下拉框中每个选项对应的索引是0,1,2，**test1**在代码中是全局变量，值为**选项索引**，可以直接访问。第二个参数名称为**test2**，参数类型是数值型，参数名后```@test1==2```的意思是，该参数**test2**显示或者隐藏是基于**test1**的，**test1**这个变量值等于2的时候（即下拉框选择第三个选项，因为第三个选项的索引是2），```test1 == 2```为真，则显示**test2**。否则隐藏**test2**这个参数。
 
    如图：
 
-   https://dn-filebox.qbox.me/82e858182b2075131ec77b86a7a5379a7ca8a040.png
+   ![](https://dn-filebox.qbox.me/82e858182b2075131ec77b86a7a5379a7ca8a040.png)
 
-   https://dn-filebox.qbox.me/56560fcdf6974d9b86c1d7b646a143721cc04839.png
+   ![](https://dn-filebox.qbox.me/56560fcdf6974d9b86c1d7b646a143721cc04839.png)
 
 #### 数据结构
       
@@ -374,7 +374,7 @@ if(ticker == null){
 另外，对于策略的容错性能测试，FMZ专门在回测中增加了独有的容错模式回测。回测系统可以根据设置的参数随机给一些实盘时会发生网络访问的API调用返回一些失败调用时的返回值。可以快速初步检测程序在实盘中的健壮性。
 
 如图：
-https://dn-filebox.qbox.me/daff1f847aa3e9b19a97d8a5d751acfdd38c83b4.png
+![](https://dn-filebox.qbox.me/daff1f847aa3e9b19a97d8a5d751acfdd38c83b4.png)
     
 #### exchange.GetTicker()
 
@@ -680,7 +680,7 @@ function main(){
 }
 ```
 
-https://dn-filebox.qbox.me/98fb48a1fabf86c59e52c62de99a0ab18207f8bb.png 
+![](https://dn-filebox.qbox.me/98fb48a1fabf86c59e52c62de99a0ab18207f8bb.png)
 获取的未完成的订单信息：
 ```
 [{"Id":17116430886,"Amount":1,"Price":808.4,"DealAmount":0,"AvgPrice":0,"Status":0,"Type":1,"ContractType":"quarter"}]
@@ -1333,7 +1333,7 @@ function main() {
   
   CTP协议：
   |后缀|意义|对应CTP原始值|
-  |--|--|--|
+  |-|-|-|
   |ioc|立即完成，否则撤销|THOST_FTDC_TC_IOC|
   |gfs|本节有效|THOST_FTDC_TC_GFS|
   |gfd|当日有效|THOST_FTDC_TC_GFD|
@@ -1345,7 +1345,7 @@ function main() {
 
   易盛协议：
   |后缀|意义|对应易盛协议原始值|
-  |--|--|--|
+  |-|-|-|
   |gfd|当日有效|TAPI_ORDER_TIMEINFORCE_GFD|
   |gtc|撤销前有效|TAPI_ORDER_TIMEINFORCE_GTC|
   |gtd|指定日期前有效|TAPI_ORDER_TIMEINFORCE_GTD|
@@ -1497,7 +1497,7 @@ function main() {
   }
   ```
   
-  /upload/asset/61d665d831870a46c58968bebc169e74.png 
+  ![](https://www.fmz.com/upload/asset/61d665d831870a46c58968bebc169e74.png)
 
 C++范例：
 ``` cpp
@@ -1516,7 +1516,7 @@ void main() {
     LogStatus("`"+tbl.dump()+"`");                                                                  // 更新显示状态栏
 }
 ```
-https://dn-filebox.qbox.me/f3fd130f34ecf3bb497c6da746d6014d29487075.png 
+![](https://dn-filebox.qbox.me/f3fd130f34ecf3bb497c6da746d6014d29487075.png)
 
 除了可以分页显示表格，也可以多个表格自上而下排列。
 
@@ -1554,7 +1554,7 @@ function main(){
 }
 ```
 运行效果：
-https://dn-filebox.qbox.me/23836e6ee0ce87f826538e4f19af3f5da08be00c.png 
+![](https://dn-filebox.qbox.me/23836e6ee0ce87f826538e4f19af3f5da08be00c.png)
 
 注意：
 策略机器人运行时，在机器人页面，如果翻看历史记录时，状态栏会进入休眠状态，停止更新。
@@ -1700,8 +1700,8 @@ var cfgE = {
   
   以上范例中图表配置对象，显示效果：
   
-  /upload/asset/166eb1fbc8087dde5c01.png 
-  /upload/asset/16dd44fc37710d7686dd.png 
+  ![](https://www.fmz.com/upload/asset/166eb1fbc8087dde5c01.png)
+  ![](https://www.fmz.com/upload/asset/16dd44fc37710d7686dd.png)
   
 - 图表配置对象上的数据直接修改图表配置，然后更新图表即可实现数据更新：
 
@@ -1845,7 +1845,7 @@ var cfgE = {
   }
   ```
 
-  https://dn-filebox.qbox.me/e7ca98598e3c82a40b949a3a2de40145a772699b.png 
+  ![](https://dn-filebox.qbox.me/e7ca98598e3c82a40b949a3a2de40145a772699b.png)
       
 #### LogReset()
 
@@ -1863,7 +1863,7 @@ function main() {
 ```LogVacuum()```，回收**SQLite**删除数据时，占用的空间。
 
 原因如下：
-https://dn-filebox.qbox.me/efed3f62349b9f7682ed46aa9bbde40ba9380278.jpg
+![](https://dn-filebox.qbox.me/efed3f62349b9f7682ed46aa9bbde40ba9380278.jpg)
 
 ### 全局函数
 #### Version()
@@ -1905,7 +1905,7 @@ function main(){
 如果出现报错：**unencryped connection**，需要修改```Mail```函数```smtpServer```参数为：
 格式```ssl://xxxxx.com:xxx```举例QQ邮箱的SMTP的ssl方式：```ssl://smtp.qq.com:465```或者：格式```smtp://xxxxx.com:xxx```。
 
-https://dn-filebox.qbox.me/1a44fac8bae38426abf33031be8781012e6c79cc.png 
+![](https://dn-filebox.qbox.me/1a44fac8bae38426abf33031be8781012e6c79cc.png)
       
 #### SetErrorFilter(...)
 
@@ -1966,6 +1966,7 @@ function main(){
 ```Dial(Address, Timeout)```，原始的Socket访问,支持**tcp**,**udp**,**tls**,**unix**协议。参数值：```Address```为string类型，填入地址，```TimeOut```为超时时间，超时，```Dial(...)```函数返回空值，单位：秒。
 
 Address参数详细说明:
+
 |--|参数说明|
 |-|-|
 |设置Dial功能的参数|在正常的地址：wss://real.okex.com:10441/websocket?compress后以"\|"符号分隔，如果参数字符串中有```|```字符，则以"\|\|"作为分隔符号。各个参数之间用"&"连接，例如ss5代理和压缩参数一起设置：Dial("wss://baidu.com/stream\|proxy=socks5://xxx:9999&compress=gzip_raw&mode=recv")|
@@ -2003,6 +2004,7 @@ read函数支持以下参数:
 
 ```read()```函数缓冲区说明：
 ws协议推送的来的数据，如果在策略```read()```函数调用之间时间间隔过长，就可能造成数据累积，这些数据储存在缓冲区。缓冲区数据结构为队列，上限2000个。超出2000后，最新的数据进入缓冲区，最旧的数据清除掉。
+
 |read函数参数:|无参数|参数:-1|参数:-2|参数:2000,单位是ms|
 |-|-|-|-|-|
 |缓冲区已有数据|立即返回最旧数据|立即返回最旧数据|立即返回最新数据|立即返回最旧数据|
@@ -2345,7 +2347,7 @@ function main() {
 每个消息字符串都可以用```#ff0000```这样的RGB值结尾,代表需要显示的前景色,如果为```#ff0000112233```这样的格式,则后六后代表背景色。
 
 颜色十六进制图：
-https://dn-filebox.qbox.me/ea159094d81dc997c563b7244885f4de723c9453.jpg 
+![](https://dn-filebox.qbox.me/ea159094d81dc997c563b7244885f4de723c9453.jpg)
 
 JavaScript范例：
 ```javascript
@@ -3006,21 +3008,21 @@ def main():
 
 在「控制中心」点击「研究环境」即可跳转。
 
-/upload/asset/16252406cbb68383cb45.png
+![](https://www.fmz.com/upload/asset/16252406cbb68383cb45.png)
 
 研究环境页面：
 
-/upload/asset/168b97f83b774f696c38.png 
+![](https://www.fmz.com/upload/asset/168b97f83b774f696c38.png)
 
 选择使用```Python3```作为研究环境代码语言。
 
-/upload/asset/16dbb18553b937fe736e.png 
+![](https://www.fmz.com/upload/asset/16dbb18553b937fe736e.png)
 
 ## get_bars函数获取行情
 
 选择Snippets选项，选择「发明者量化」子选项中的「获取行情数据」中的「get_bars - 获取各种时间周期的 bar 数据」。
   
-/upload/asset/168fb8901e050b76861b.png  
+![](https://www.fmz.com/upload/asset/168fb8901e050b76861b.png)
 
 自动创建一个单元：
 
@@ -3039,13 +3041,13 @@ def get_bars(symbol, unit='1d', count=200, start=None, end=None):
 ```
 点击运行即可看到输出：  
 
-/upload/asset/164f14d2d4687d74577f.png 
+![](https://www.fmz.com/upload/asset/164f14d2d4687d74577f.png)
 
 ## 加载回测环境
 
 选择**Snippets**选项，选择「发明者量化」子选项中的「创建回测」选项。
 
-/upload/asset/17499541d77f9f2a10f8.png 
+![](https://www.fmz.com/upload/asset/17499541d77f9f2a10f8.png)
 
 自动创建了一个单元：
 ```python
@@ -3076,7 +3078,7 @@ print("account2:", account2)
 ```
 
 点击「运行按钮」
-/upload/asset/165e70de16cf1ab7c132.png
+![](https://www.fmz.com/upload/asset/165e70de16cf1ab7c132.png)
 
 # 本地回测引擎
 发明者量化交易平台开源了```JavaScript```语言和```Python```语言的本地回测引擎
@@ -3093,13 +3095,13 @@ print("account2:", account2)
   
   - 安装截图：
     
-    /upload/asset/167b4a04cdff1b566d75.png 
+    ![](https://www.fmz.com/upload/asset/167b4a04cdff1b566d75.png)
 
   - 运行：
 
     复制```github```项目上的范例代码，粘贴进去即可看到运行结果，运行最后执行```console.log(task.Join())```语句，会输出一个回测结果，是一个JSON数据结构，可以自行解析。
 
-    /upload/asset/17166396e956204407f7.png    
+    ![](https://www.fmz.com/upload/asset/17166396e956204407f7.png)
 
 - Python语言回测引擎
 
@@ -3113,22 +3115,22 @@ print("account2:", account2)
   
   - 安装截图：
 
-    /upload/asset/1732f65971df399b0480.png 
+    ![](https://www.fmz.com/upload/asset/1732f65971df399b0480.png)
 
   - 安装后创建一个```Python```测试策略文件。
 
-    /upload/asset/168b73c9c23db2d47c5c.png 
+    ![](https://www.fmz.com/upload/asset/168b73c9c23db2d47c5c.png)
 
   - 运行使用：
   
-    /upload/asset/16294f0789ea0269241e.png 
+    ![](https://www.fmz.com/upload/asset/16294f0789ea0269241e.png)
 
 
 # **FMZ平台扩展API**
 为了更方便的满足用户各种环境下操作机器人的需要求,FMZ推出平台API调用功能。
   
 ### 创建ApiKey
-https://dn-filebox.qbox.me/5625424e96fb259d0648e849823001fa6b9c6e93.png 
+![](https://dn-filebox.qbox.me/5625424e96fb259d0648e849823001fa6b9c6e93.png)
     
 ### API返回码(code)
 |描述|代码|
@@ -3908,13 +3910,13 @@ func main() {
 
   实盘机器人创建并运行
 
-  https://dn-filebox.qbox.me/9e3757aa6bf27a42c144a27d850207e920a6da3b.png 
+  ![](https://dn-filebox.qbox.me/9e3757aa6bf27a42c144a27d850207e920a6da3b.png)
         
 #### PluginRun(Settings)
 
 ```PluginRun(Settings)```使用扩展API调用**调试工具**。
 
-https://dn-filebox.qbox.me/47b701397addaaa086af6556b6b88578192b128b.png 
+![](https://dn-filebox.qbox.me/47b701397addaaa086af6556b6b88578192b128b.png)
 
 - 参数
 
@@ -4071,7 +4073,7 @@ https://dn-filebox.qbox.me/47b701397addaaa086af6556b6b88578192b128b.png
   ```
 
   查询的日志截图：
-  https://dn-filebox.qbox.me/58aa7b866e2148eefca4e566cc8ef1a166c924a1.png 
+  ![](https://dn-filebox.qbox.me/58aa7b866e2148eefca4e566cc8ef1a166c924a1.png)
 
   以上返回结果数据中Arr属性值描述：
 
@@ -4239,12 +4241,12 @@ function main() {
 }
 ```
 
-/upload/asset/164b03dc5e6ccc00848c.png 
+![](https://www.fmz.com/upload/asset/164b03dc5e6ccc00848c.png)
 
 回测系统中自定义的数据画出的图表：
-/upload/asset/1669174fd58055c61f96.png 
+![](https://www.fmz.com/upload/asset/1669174fd58055c61f96.png)
 策略打印信息：
-/upload/asset/16673deae7c3a18a5c6e.png 
+![](https://www.fmz.com/upload/asset/16673deae7c3a18a5c6e.png)
   
 ### Websocket协议
 **数字货币```WebSocket```协议**
@@ -4261,6 +4263,7 @@ function main() {
 使用```exchange.IO("trade_normal")```切换回普通账户模式。
 
 支持的交易所：
+
 |交易所|备注|
 |-|-|
 |OKEX V3|杠杆账户模式的交易对和普通的有所不同，有些交易对可能没有。|
@@ -4292,7 +4295,7 @@ function onexit(){
     }
 }
 ```
-https://dn-filebox.qbox.me/2f1197141de79b13701857a4eb897602f298ba43.png 
+![](https://dn-filebox.qbox.me/2f1197141de79b13701857a4eb897602f298ba43.png)
   
 #### 2、```init()```初始化函数
   
@@ -4310,7 +4313,7 @@ function init(){     // 初始化函数
 }
 ```
 
-https://dn-filebox.qbox.me/60317252def9ef74f612e176528d20d4dcdb1fe7.png 
+![](https://dn-filebox.qbox.me/60317252def9ef74f612e176528d20d4dcdb1fe7.png)
 
 #### 3、```onerror()```函数
 
