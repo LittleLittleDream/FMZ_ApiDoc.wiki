@@ -408,6 +408,7 @@ function main(){
 ```exchange.GetDepth()```，获取交易所订单薄。返回值:```Depth```结构体。
 
 ```Depth```结构体包含两个结构体数组，分别是```Asks[]```和```Bids[]```，Asks和Bids包含以下结构体变量:
+
 |数据类型|变量名|说明|
 |-|-|-|
 |number|Price|价格|
