@@ -1332,6 +1332,7 @@ function main() {
   交易所暂不支持这种类型：```exchange.SetDirection("sell_gtd-20170111");```
   
   CTP协议：
+
   |后缀|意义|对应CTP原始值|
   |-|-|-|
   |ioc|立即完成，否则撤销|THOST_FTDC_TC_IOC|
@@ -1344,6 +1345,7 @@ function main() {
   |fok|未能完全成交，全部撤销|THOST_FTDC_TC_IOC|
 
   易盛协议：
+  
   |后缀|意义|对应易盛协议原始值|
   |-|-|-|
   |gfd|当日有效|TAPI_ORDER_TIMEINFORCE_GFD|
